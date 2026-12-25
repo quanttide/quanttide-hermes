@@ -16,6 +16,8 @@
 | `apps/qtcloud-hermes` | [qtcloud-hermes](https://github.com/quanttide/qtcloud-hermes) | Hermes 适配的可部署应用 |
 | `data/context` | [quanttide-context-of-hermes-agent](https://github.com/quanttide/quanttide-context-of-hermes-agent) | 语境：驱动层——干活时装载的背景与驱动规则 |
 | `data/profile` | [quanttide-profile-of-hermes-agent](https://github.com/quanttide/quanttide-profile-of-hermes-agent) | 档案：装配层——可安装的 profile 分发件（一目录一个 profile） |
+| `data/journal` | [quanttide-journal-of-hermes-agent](https://github.com/quanttide/quanttide-journal-of-hermes-agent) | 日志：Hermes 智能体适配相关的日志、周报、会议纪要与业务记录 |
+| `data/library` | [quanttide-library-of-hermes-agent](https://github.com/quanttide/quanttide-library-of-hermes-agent) | 图书馆：Hermes 智能体相关工具、平台、资源的介绍与收录 |
 | `examples/quanttide-hermes-lab` | [quanttide-hermes-lab](https://github.com/quanttide/quanttide-hermes-lab) | 实验室：接口与信息架构原型 |
 | `packages/quanttide-hermes-toolkit` | [quanttide-hermes-toolkit](https://github.com/quanttide/quanttide-hermes-toolkit) | 共享工具包 |
 

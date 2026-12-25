@@ -2,6 +2,7 @@
 
 ## [Unreleased]
 
+- 注册日志（`data/journal` → `quanttide-journal-of-hermes-agent`）与图书馆（`data/library` → `quanttide-library-of-hermes-agent`），两仓只有骨架，内容随后随事件与资料落进来。
 - 初始化适配仓库：注册语境（`data/context` → `quanttide-context-of-hermes-agent`）。
 - 注册应用、实验室与工具包三件套（`apps/qtcloud-hermes`、`examples/quanttide-hermes-lab`、`packages/quanttide-hermes-toolkit`）。
 - 注册档案（`data/profile` → `quanttide-profile-of-hermes-agent`），存放 Hermes Worker 类配置文件。
