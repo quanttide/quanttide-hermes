@@ -14,10 +14,17 @@
 | 路径 | 仓库 | 说明 |
 |:--|:--|:--|
 | `apps/qtcloud-hermes` | [qtcloud-hermes](https://github.com/quanttide/qtcloud-hermes) | Hermes 适配的可部署应用 |
-| `data/context` | [quanttide-context-of-hermes-agent](https://github.com/quanttide/quanttide-context-of-hermes-agent) | 语境：素材与未定稿的整理内容 |
-| `data/profile` | [quanttide-profile-of-hermes-agent](https://github.com/quanttide/quanttide-profile-of-hermes-agent) | 档案：智能体装配与运行配置 |
+| `data/context` | [quanttide-context-of-hermes-agent](https://github.com/quanttide/quanttide-context-of-hermes-agent) | 语境：驱动层——干活时装载的背景与驱动规则 |
+| `data/profile` | [quanttide-profile-of-hermes-agent](https://github.com/quanttide/quanttide-profile-of-hermes-agent) | 档案：装配层——可安装的 profile 分发件（一目录一个 profile） |
 | `examples/quanttide-hermes-lab` | [quanttide-hermes-lab](https://github.com/quanttide/quanttide-hermes-lab) | 实验室：接口与信息架构原型 |
 | `packages/quanttide-hermes-toolkit` | [quanttide-hermes-toolkit](https://github.com/quanttide/quanttide-hermes-toolkit) | 共享工具包 |
+
+## 语境与档案的分工
+
+| 资产 | 层 | 回答 | 形态 |
+|:--|:--|:--|:--|
+| `data/context` | 驱动层 | 干活时带着什么背景与判断 | 无时态，只留当前生效的驱动规则，按主题分篇，可单独加载 |
+| `data/profile` | 装配层 | 我是谁、用什么模型、怎么装 | 一目录一个 profile：`distribution.yaml` 清单 + `config.yaml` 运行时配置 + `SOUL.md` 身份 + `README.md`，`hermes profile install ./<目录>` 安装到本机 |
 
 `data/` 放装载进运行时的记忆资产，`docs/` 放供人阅读的文档产物。
 
