@@ -7,4 +7,4 @@
 - 注册应用、实验室与工具包三件套（`apps/qtcloud-hermes`、`examples/quanttide-hermes-lab`、`packages/quanttide-hermes-toolkit`）。
 - 注册档案（`data/profile` → `quanttide-profile-of-hermes-agent`），存放 Hermes Worker 类配置文件。
 - 语境新增四篇驱动规则（`runtime.md`、`conventions.md`、`memory.md`、`authoring.md`）；`data/profile/default` 去掉脱敏记忆快照，恢复为纯分发件。
-- `qtcloud-hermes` 迁入 Hermes 会话归档与技能治理 CLI；`qtfounder-hermes` 收窄为创始人扩展（插件正本与私有落点配置），旧技能存档迁入私有归档池。
+- `qtcloud-hermes` 迁入 Hermes 会话归档与技能治理 CLI；创始人私有扩展收窄为插件正本与私有落点配置，旧技能存档迁入私有归档池。
